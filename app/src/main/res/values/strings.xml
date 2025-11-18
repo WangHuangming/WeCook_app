@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">WeCook</string>
+    <string name="text_pantry">text_pantry</string>
+    <string name="by_id">by id</string>
+    <string name="by_category">by category</string>
+    <string name="by_name">by name</string>
+    <string name="by_weight">by weight</string>
+    <string name="by_title">by title</string>
+    <string-array name="sort_options">
+        <item>by id </item>
+        <item>by category</item>
+        <item>by name</item>
+        <item>by weight</item>
+    </string-array>
+
+</resources>
